@@ -46,7 +46,7 @@ Any question or no time to make your own changes? _**Feel free to create an issu
 - [Big Numbers Calculator 2](https://defuse.ca/big-number-calculator.htm): an online **calculator for huge integers**, worse UI but maybe better performance
 - [RSA Calculator](https://www.cryptool.org/en/cto/highlights/rsa-step-by-step): online **RSA parameters calculator with encryption/decryption**, works also with big numbers 
 - [Inverse mod N Calculator](https://www.dcode.fr/modular-inverse): compute the **modular inverse of a number**, even with big numbers
-- [RsaCtfTool](https://github.com/Ganapati/RsaCtfTool): Python tool to perform **RSA attacks**
+- [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool): Python tool to perform **RSA attacks**
 - [FactorDB](http://factordb.com/): find **well-known integer factorization**
 - [CrackStation](https://crackstation.net/): online **hash cracker** (md5, sha, ...)
 - [Vigenere Solver](https://www.guballa.de/vigenere-solver): very good online **Vigenere Cipher solver** with bruteforce
@@ -107,6 +107,7 @@ Any question or no time to make your own changes? _**Feel free to create an issu
 - [Wayback Machine](https://archive.org/web/): **webpage archive at a certain time**
 - [Sherlock](https://github.com/sherlock-project/sherlock): hunt down **social media accounts by username**
 - [Email lookup](https://epieos.com/): tool to **retrieve information linked to an email address**
+- [Xquik](https://github.com/Xquik-dev/x-twitter-scraper): Independent X (Twitter) data API for search, follower export, monitors, and MCP.
 
 ## Reversing ↩️
 ### Tools
