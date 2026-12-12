@@ -107,6 +107,7 @@ Any question or no time to make your own changes? _**Feel free to create an issu
 - [Wayback Machine](https://archive.org/web/): **webpage archive at a certain time**
 - [Sherlock](https://github.com/sherlock-project/sherlock): hunt down **social media accounts by username**
 - [Email lookup](https://epieos.com/): tool to **retrieve information linked to an email address**
+- [UserSearch](https://usersearch.com/): **username, email and phone research** with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 
 ## Reversing ↩️
 ### Tools
